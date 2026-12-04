@@ -2,9 +2,13 @@
 
 一个 Windows 3D 机甲对战原型。使用 C++17、Win32/WGL 和 OpenGL 3.3 Core。场地、机甲、特效和 HUD 都由代码绘制。
 
+[**下载 Windows x64 试玩版（ReflectionArena.exe）**](https://github.com/Vivianlee77/reflection-arena/releases/latest/download/ReflectionArena.exe)
+
+下载后双击 EXE，按 `Enter` 开始对战。需要支持 OpenGL 3.3 Core 的显卡驱动。
+
 ![《反冲擂台》实机画面，橙色机甲撞上青色护栏后反弹](docs/gameplay.png)
 
-## 运行
+## 从源码编译运行
 
 编译需要 PATH 中有 MinGW-w64 的 `g++`，或在 MSVC Developer PowerShell 中使用 `cl`。在仓库根目录运行以下命令，启动后按 `Enter` 开始对战。
 
